@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", "Inter", sans-serif;
+  --font-serif: "Nanum Myeongjo", serif;
+  
+  --color-sage-50: #f4f7f5;
+  --color-sage-100: #e6ede9;
+  --color-sage-200: #ccdcd2;
+  --color-sage-500: #558564;
+  --color-sage-600: #426b4e;
+  --color-sage-700: #35533f;
+  --color-sage-900: #1b2e21;
+}
+
+/* Custom soft glow and scrollbar utilities */
+.glow-subtle {
+  box-shadow: 0 4px 20px -2px rgba(85, 133, 100, 0.08);
+}
+
+.glow-card {
+  box-shadow: 0 10px 30px -5px rgba(85, 133, 100, 0.12);
+}
+
+/* Custom transitions */
+.transition-all-smooth {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

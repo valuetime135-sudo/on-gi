@@ -1,0 +1,6 @@
+{
+  "name": "교사 위로 상담소",
+  "description": "지친 선생님들의 마음을 보듬고 위로해 드리는 따뜻한 AI 상담실이자 힐링 쉼터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
